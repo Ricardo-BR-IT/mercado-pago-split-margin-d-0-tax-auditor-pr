@@ -1,0 +1,28 @@
+{
+  "slug": "mercado-pago-split-margin-d-0-tax-auditor-pr",
+  "name": "Mercado Pago Split Margin & D+0 Tax Auditor Pro",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • FinOps & Marketplace Settlement Reconciliation",
+  "pitch_summary": "Automates the real-time reconciliation of Mercado Pago net settlements across D+0, D+14, and D+30 liberation schedules, neutralizing hidden MDR fees, anticipação rates, and split discrepancies to recover up to 4.8% in monthly margin leakage.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "reconcile_marketplace_splits",
+    "calculate_liberation_margin",
+    "audit_chargeback_evidence"
+  ],
+  "sample_payload": {
+    "merchant_id": "MP_BR_998124039",
+    "liberation_profile": "D+0_ANTIPICACAO",
+    "gross_volume_brl": 185400.5,
+    "piX_share_percentage": 68.4,
+    "split_commission_target": 8.5,
+    "auto_reconcile_enabled": true
+  },
+  "scopes": [
+    "read:payments",
+    "write:payments",
+    "read:balance",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/9B64gB8g94pY1lO6g39N22C"
+}
